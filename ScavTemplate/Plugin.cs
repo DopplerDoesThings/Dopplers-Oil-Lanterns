@@ -30,7 +30,7 @@ namespace ModNamespace
     {
         public const string ModGUID = "com.Doppler.lanterns";
         public const string ModName = "Doppler's Expanded Lanterns";
-        public const string ModVersion = "1.0.0";
+        public const string ModVersion = "1.1.0";
 
         internal static new ManualLogSource Logger;
         private readonly Harmony _harmony = new(ModGUID);
