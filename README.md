@@ -21,4 +21,4 @@ The oil lantern is balanced to provide a similar light level to the torch withou
 Its unique quirk is that depending on the condition left in the lamp the light will dim accordingly as the flame sputters before dying. The light level has however been capped to ensure that it doesn't become useless or impractical to carry around. 
 
 The Lantern working at maximum fuel and its brightest. Roughly at the brightness of a torch.
-![alt text](https://github.com/DopplerDoesThings/Dopplers-Oil-Lanterns/tree/main/MarkdownImages/LanternPeak.png "The lantern operating at its brightest.")
+![alt text](/MarkdownImages/LanternPeak.png "The lantern operating at its brightest.")
