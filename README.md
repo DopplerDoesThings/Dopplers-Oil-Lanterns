@@ -22,3 +22,12 @@ Its unique quirk is that depending on the condition left in the lamp the light w
 
 The Lantern working at maximum fuel and its brightest. Roughly at the brightness of a torch.
 ![alt text](/MarkdownImages/LanternPeak.png "The lantern operating at its brightest.")
+
+The Lantern working at its lowest brightness. >25 Condition Left.
+![alt text](/MarkdownImages/LanternLow.png "The lantern operating at its worst form.")
+
+The lantern can be refilled using its crafting recipe seen here.
+![alt text](/MarkdownImages/LanternRefillRecipe.png "The crafting recipe for refilling the lantern with oil.")
+
+The light also subtly flickers to give the flame a more realistic effect.
+![alt text](/MarkdownImages/LanternFlicker.gif "The lantern flickering slightly in the fog of the Frozen Depths.")
