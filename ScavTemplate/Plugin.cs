@@ -56,7 +56,7 @@ namespace ModNamespace
                 new CustomItemInfo
                 {
                     fullName = "Oil Lantern",
-                    description = "A heavy, old fashioned oil lantern that burns fuel to produce light.", //+ "<color=yellow> Use to enable / disable sound. </color>",
+                    description = "A heavy, old fashioned oil lantern that burns fuel to produce light.",
                     category = "utility",
                     weight = 1.8f,
                     value = 20,
@@ -68,13 +68,6 @@ namespace ModNamespace
                     tags = "belttool",
                     Light = new LightProperties(),
 
-                    //relatively safe since you can't use an item before its been created in the cosmic realm
-                    /*useAction = (body, item) =>
-                    {
-                        LanternBehaviour lanternBehaviour = item.GetComponent<LanternBehaviour>();
-                        lanternBehaviour.DisableGasHiss();
-                    },*/
-
                 }
                 .AddSpawnComponent<LanternBehaviour>(),
                 oilLanternSpriteAlt
@@ -85,7 +78,6 @@ namespace ModNamespace
                 INT = 5,
                 category = Recipes.RecipeCategory.Utilities,
                 isRepair = true,
-                specialKnown = true,
                 result = new RecipeResult { id = "oillantern" },
                 items = new List<RecipeItem>
                 {
@@ -100,9 +92,6 @@ namespace ModNamespace
         {
             private Item item;
             private SpriteRenderer spriteRenderer;
-            //private AudioSource audioSource;
-
-            private bool canHiss = true;
 
             Sprite oilLanternSprite = AssetLoader.LoadEmbeddedSprite("OilLantern.png");
             Sprite oilLanternSpriteAlt = AssetLoader.LoadEmbeddedSprite("OilLanternAlt.png");
@@ -114,8 +103,6 @@ namespace ModNamespace
                 spriteRenderer = item.GetComponent<SpriteRenderer>();
 
                 CUCoreUtils.playSoundAt(oilLanternHiss, volume: 15.0f, delay: 0f, pitch: 0.5f, position: (Vector2)item.transform.position);
-
-                //audioSource = item.gameObject.AddComponent<AudioSource>();
             }
 
             private void Update()
@@ -149,35 +136,12 @@ namespace ModNamespace
                     });
 
                     spriteRenderer.sprite = oilLanternSpriteAlt;
-                    //audioSource.Stop();
                 }
                 else if (item.condition <= 1)
                 {
                     spriteRenderer.sprite = oilLanternSprite;
                 }
-
-/*                if(!audioSource.isPlaying && canHiss)
-                {
-                    audioSource.clip = oilLanternHiss;
-                    audioSource.loop = true;
-                    audioSource.volume = 0.15f;
-                    audioSource.pitch = UnityEngine.Random.Range(0f, 1f);
-                    audioSource.Play();
-                }*/
             }
-
-/*            public void DisableGasHiss()
-            {
-                if(canHiss)
-                {
-                    canHiss = false;
-                    audioSource.Stop();
-                }
-                else if(!canHiss)
-                {
-                    canHiss = true;
-                }
-            }*/
         }
     }
 }

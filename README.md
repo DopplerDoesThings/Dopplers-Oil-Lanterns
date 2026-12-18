@@ -29,5 +29,8 @@ The Lantern working at its lowest brightness. >25 Condition Left.
 The lantern can be refilled using its crafting recipe seen here.
 ![alt text](/MarkdownImages/LanternRefillRecipe.png "The crafting recipe for refilling the lantern with oil.")
 
-The light also subtly flickers to give the flame a more realistic effect.
+The light also subtly flickers to give the flame a more realistic effect. (Gif Quality is going to be poor)
 ![alt text](/MarkdownImages/LanternFlicker.gif "The lantern flickering slightly in the fog of the Frozen Depths.")
+
+## What else does this mod touch?
+Nothing. It adds. Doesn't modify anything within the core game code. Should be safe to drop into most games. Remove at your own risk however.
